@@ -1,1 +1,1 @@
-Welcome to the chequer wiki!
+[Components](https://github.com/hhhyaaon/chequer/wiki/Components)
