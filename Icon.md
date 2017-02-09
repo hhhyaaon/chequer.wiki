@@ -18,7 +18,10 @@ Icon通过伪类显示iconfont图标，Icon显示的图片与iconfont定义的�
     content: "\e65c";
 }
 ```
+使用时，通过设置props的type属性，显示不同的图标。
 
+## 关于定义iconfont
+Icon使用的字体图标使用[阿里矢量图标库生成](http://www.iconfont.cn/)
 
 # Props
 | 字段名  | 类型   | 默认值    | 说明  |
