@@ -26,6 +26,6 @@ Icon使用的字体图标使用[阿里矢量图标库生成](http://www.iconfont
 # Props
 | 字段名  | 类型   | 默认值    | 说明  |
 |:----- |:------|:-----|:------|
-| type   | string | default | 按钮类型，可选值：`default`、`primary`、`minor`|
+| type   | string | 无 | 按钮类型|
 
 
