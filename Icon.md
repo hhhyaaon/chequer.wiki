@@ -12,6 +12,13 @@ render(){
 
 # 使用说明
 Icon通过伪类显示iconfont图标，Icon显示的图片与iconfont定义的类名一一对应
+类名定义方式如下：
+```
+.chq-ico-[type]:before {
+    content: "\e65c";
+}
+```
+
 
 # Props
 | 字段名  | 类型   | 默认值    | 说明  |
